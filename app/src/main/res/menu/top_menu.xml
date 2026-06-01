@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    >
+    <item
+        android:id="@+id/itemSearchHikes"
+        android:title="Search Hikes By Name"
+        android:icon="@android:drawable/ic_menu_search"
+        app:showAsAction="ifRoom|collapseActionView"
+        app:actionViewClass="androidx.appcompat.widget.SearchView" />
+    <item
+        android:id="@+id/itemResetHikes"
+        android:title="Reset Hikes"
+        android:icon="@drawable/ic_reset"
+        app:showAsAction="always" />
+    <item
+        android:id="@+id/itemSetting"
+        android:title="Setting"
+        android:icon="@drawable/ic_setting"
+        app:showAsAction="ifRoom"
+        />
+    <item android:title="Profile"
+        android:icon="@drawable/ic_profile"
+        app:showAsAction="never"/>
+    <item
+        android:title="Log out"
+        android:icon="@drawable/ic_logout"
+        app:showAsAction="never"/>
+
+</menu>

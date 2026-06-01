@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">M-HikeAppilcation</string>
+    <string name="hike_name">Name of Hike:</string>
+    <string name="Location">Location:</string>
+    <string name="dateOfHike">Date of Hike:</string>
+    <string name="startTime">Start Time:</string>
+    <string name="duration">Estimated Duration:</string>
+    <string name="parking">Parking :</string>
+    <string name="length">Length of Hike:</string>
+    <string name="difficultyLevel">Difficulty Level:</string>
+    <string name="Description">Description:</string>
+    <string name="noHikes">No Hike Available Yet!!!</string>
+</resources>
